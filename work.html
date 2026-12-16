@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work | LORDSGARDEN</title>
+  <meta name="description" content="See what LORDSGARDEN builds. Try our live demos and explore the concept projects that show how we solve real business problems with software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="progress"></div>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="LORDSGARDEN home">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#5b2a9e"/><path d="M10 9v16h14" fill="none" stroke="#e5b73b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        LORDSGARDEN
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a class="btn btn-purple" href="contact.html">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="blob b1"></div>
+      <div class="wrap">
+        <span class="badge">Our work</span>
+        <h1>Don’t just take our word for it. Try it.</h1>
+        <p>LORDSGARDEN was founded in 2026, so we show our work openly. Every project below is labelled honestly as a concept, a live demo or a delivered client project. Open a live demo and use it yourself.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>How to read this page</h2>
+        <p class="lead">We would rather be clear than impressive. Each project carries one of three labels, so you always know exactly what you are looking at.</p>
+        <div class="legend" style="margin-top:1.4rem">
+          <span><i class="dot concept-dot"></i> <strong>Concept:</strong> designed to show our thinking, not yet built</span>
+          <span><i class="dot live-dot"></i> <strong>Live demo:</strong> a working app you can open and try</span>
+          <span><i class="dot client-dot"></i> <strong>Client project:</strong> delivered for a real client</span>
+        </div>
+        <p style="margin-top:1rem">Our live demos are small on purpose. They store information only in your own browser, so there are no accounts and nothing is shared. They show how we think about simple, clear screens. A full product for a client would add secure logins, a real database and hosting.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="lead">Filter by the kind of product you are interested in.</p>
+
+        <div class="filters" id="filters" role="group" aria-label="Filter projects" style="margin-top:1.4rem">
+          <button class="on" data-f="all">All</button>
+          <button data-f="saas">SaaS</button>
+          <button data-f="web">Web</button>
+          <button data-f="app">Apps</button>
+          <button data-f="software">Software</button>
+        </div>
+
+        <!--
+          HOW TO ADD PROOF LATER:
+          data-demo="link"      shows a green "Live demo" badge and an Open button
+          data-code="link"      shows a View code button
+          data-client="Name"    shows a purple client badge
+        -->
+        <div class="work-grid" id="work-grid">
+
+          <article class="work" data-cat="web saas" data-demo="booknow/index.html" data-code="" data-client="">
+            <div class="work-top"><span class="chip">Web app</span><span class="concept">Concept</span></div>
+            <h3>BookNow</h3>
+            <p><strong>The problem:</strong> clinics, salons and consultants lose customers and time to missed calls, double bookings and messages that get buried.</p>
+            <p><strong>The idea:</strong> a simple page where customers choose a service, a date and a free time, and the booking is confirmed straight away.</p>
+            <ul class="mini">
+              <li>Customers see only the times that are still free</li>
+              <li>Taken times are blocked, so double bookings cannot happen</li>
+              <li>Bookings can be cancelled in one tap</li>
+            </ul>
+            <div class="work-links"></div>
+          </article>
+
+          <article class="work" data-cat="software" data-demo="stockline/index.html" data-code="" data-client="">
+            <div class="work-top"><span class="chip">Business system</span><span class="concept">Concept</span></div>
+            <h3>StockLine</h3>
+            <p><strong>The problem:</strong> shops and small warehouses often track stock in notebooks, so nobody knows what is running low until it is gone.</p>
+            <p><strong>The idea:</strong> a clear stock list that updates as you sell, shows the total value of what you hold, and flags items that are almost finished.</p>
+            <ul class="mini">
+              <li>Add, update and remove items in seconds</li>
+              <li>Total stock value calculated automatically, in naira</li>
+              <li>Low-stock warnings in red</li>
+            </ul>
+            <div class="work-links"></div>
+          </article>
+
+          <article class="work" data-cat="web" data-demo="" data-code="" data-client="">
+            <div class="work-top"><span class="chip">Web platform</span><span class="concept">Concept</span></div>
+            <h3>Market Day</h3>
+            <p><strong>The problem:</strong> local traders often sell only to people who walk past, which limits how many customers they can reach.</p>
+            <p><strong>The idea:</strong> an online marketplace where traders list products, manage orders and receive payments, and buyers can follow their orders.</p>
+            <ul class="mini">
+              <li>Seller dashboards and product pages</li>
+              <li>Online checkout</li>
+              <li>Order tracking for buyers</li>
+            </ul>
+            <div class="work-links"></div>
+          </article>
+
+          <article class="work" data-cat="app" data-demo="" data-code="" data-client="">
+            <div class="work-top"><span class="chip">Mobile app</span><span class="concept">Concept</span></div>
+            <h3>RouteWise</h3>
+            <p><strong>The problem:</strong> late or lost deliveries frustrate customers, and riders waste fuel on poor routes.</p>
+            <p><strong>The idea:</strong> a delivery app that helps riders choose the quickest route and lets customers follow their order live.</p>
+            <ul class="mini">
+              <li>Live order tracking</li>
+              <li>Separate rider and customer apps</li>
+              <li>Designed to work on slower networks</li>
+            </ul>
+            <div class="work-links"></div>
+          </article>
+
+          <article class="work" data-cat="saas" data-demo="" data-code="" data-client="">
+            <div class="work-top"><span class="chip">SaaS</span><span class="concept">Concept</span></div>
+            <h3>ClassBook</h3>
+            <p><strong>The problem:</strong> schools spend hours on attendance, results and chasing fees, often on paper.</p>
+            <p><strong>The idea:</strong> school software sold as a monthly subscription, with accounts for teachers, parents and administrators.</p>
+            <ul class="mini">
+              <li>Attendance and results in one place</li>
+              <li>Fee reminders for parents</li>
+              <li>Printable report cards</li>
+            </ul>
+            <div class="work-links"></div>
+          </article>
+
+          <article class="work open" data-cat="all">
+            <h3>Your project here</h3>
+            <p>We are looking for our first clients. Tell us what you want to build and we will make it our best work.</p>
+            <a class="btn btn-gold" href="contact.html">Start a project</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>How we approach every project</h2>
+        <p class="lead">The same thinking sits behind every project on this page, and behind every client project we take on.</p>
+        <div class="grid">
+          <article class="card"><h3>We start with the problem</h3><p>Every project above begins with a real problem that businesses face. If we cannot describe the problem clearly, we are not ready to build the solution.</p></article>
+          <article class="card"><h3>We keep it simple</h3><p>A tool that people understand in ten seconds will be used. A tool that needs a manual will not. We cut everything that does not help.</p></article>
+          <article class="card"><h3>We design for real life</h3><p>Slow networks, small phones, mobile payments and busy people are part of our design from day one, not an afterthought.</p></article>
+          <article class="card"><h3>We show working software</h3><p>You will not wait months to see something. We share working versions regularly, so you can guide the product as it grows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="wrap">
+        <h2>Our commitments to every client</h2>
+        <p class="lead">We are new, so we earn your trust in writing and in the open.</p>
+        <div class="trust">
+          <div><strong>Regular demos</strong><span>See working software throughout the project, not only at the end.</span></div>
+          <div><strong>You own your code</strong><span>Once you have paid, the source code belongs to you.</span></div>
+          <div><strong>Clear scope in writing</strong><span>Price, features and dates agreed before we start.</span></div>
+          <div><strong>Support after launch</strong><span>We stay to fix problems and improve your product.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <div>
+          <h2>Be our next case study.</h2>
+          <p>Tell us what you want to build. We will reply within two working days with honest advice and a clear next step.</p>
+        </div>
+        <a class="btn btn-gold" href="contact.html">Talk to LORDSGARDEN</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h3>LORDSGARDEN</h3>
+          <p>A software development company founded in 2026. We build software that helps businesses grow.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>hello@yourdomain.com</li>
+            <li>+234 000 000 0000</li>
+            <li>Nigeria</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> LORDSGARDEN. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Proof badges and buttons, built from each card's data attributes
+    document.querySelectorAll(".work[data-demo]").forEach(function (card) {
+      var demo = card.getAttribute("data-demo").trim();
+      var code = card.getAttribute("data-code").trim();
+      var client = card.getAttribute("data-client").trim();
+      var badge = card.querySelector(".concept");
+      var links = card.querySelector(".work-links");
+
+      if (client) {
+        badge.textContent = "Client: " + client;
+        badge.className = "concept client";
+      } else if (demo) {
+        badge.textContent = "Live demo";
+        badge.className = "concept live";
+      }
+      if (demo) {
+        var a = document.createElement("a");
+        a.className = "btn btn-purple small";
+        a.href = demo;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = "Open live demo";
+        links.appendChild(a);
+      }
+      if (code) {
+        var b = document.createElement("a");
+        b.className = "btn btn-ghost small";
+        b.href = code;
+        b.target = "_blank";
+        b.rel = "noopener";
+        b.textContent = "View code";
+        links.appendChild(b);
+      }
+    });
+
+    // Project filter buttons
+    var buttons = document.querySelectorAll("#filters button");
+    var projects = document.querySelectorAll("#work-grid .work");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        buttons.forEach(function (b) { b.classList.remove("on"); });
+        btn.classList.add("on");
+        var f = btn.getAttribute("data-f");
+        projects.forEach(function (p) {
+          var cats = p.getAttribute("data-cat").split(" ");
+          p.style.display = (f === "all" || cats.indexOf(f) > -1 || cats.indexOf("all") > -1) ? "" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>

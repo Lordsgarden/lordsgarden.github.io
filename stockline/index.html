@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockLine demo | LORDSGARDEN</title>
+<style>
+:root{--p:#5b2a9e;--d:#25104a;--s:#f4effb;--l:#e0d5f0;--g:#e5b73b;--i:#1a1230}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--i);background:var(--s)}
+header{background:var(--d);color:#fff;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+header a{color:var(--g);font-weight:700;text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+.note{background:#fbf0cb;color:#6b5200;padding:.6rem .9rem;border-radius:8px;font-size:.92rem}
+h1{margin:1rem 0 .8rem;font-size:1.8rem}h2{margin:0 0 .8rem;font-size:1.2rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.stats div{background:#fff;border:1px solid var(--l);border-radius:10px;padding:.9rem;text-align:center}
+.stats b{display:block;font-size:1.4rem;color:var(--p)}.stats span{font-size:.9rem;color:#5d5473}
+.card{background:#fff;border:1px solid var(--l);border-top:4px solid var(--p);border-radius:10px;padding:1.3rem;margin-top:1.2rem}
+.form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.6rem}
+input{width:100%;font:inherit;padding:.7rem;border:2px solid var(--l);border-radius:8px}
+.btn{background:var(--p);color:#fff;border:0;border-radius:8px;padding:.7rem 1.4rem;font:inherit;font-weight:700;cursor:pointer}
+.msg{margin-top:.7rem;font-weight:700}.ok{color:#1d7a46}.bad{color:#b3261e}
+.row{display:grid;grid-template-columns:1fr auto auto auto;gap:.9rem;align-items:center;padding:.75rem 0;border-top:1px solid var(--l)}
+.low .nm{color:#b3261e;font-weight:700}
+.qty{display:flex;align-items:center;gap:.6rem;font-weight:700}
+.qty button{width:30px;height:30px;border-radius:50%;border:2px solid var(--p);background:#fff;color:var(--p);font-weight:800;cursor:pointer}
+.del{background:none;border:0;color:#b3261e;font-weight:700;cursor:pointer}
+@media(max-width:640px){.form{grid-template-columns:1fr 1fr}.form input:first-child,.form .btn{grid-column:1/-1}.row{grid-template-columns:1fr auto}}
+</style></head><body>
+<header><strong>StockLine</strong><a href="../work.html">← Back to LORDSGARDEN</a></header>
+<main>
+<p class="note">Demo by LORDSGARDEN. Your stock is saved only in your own browser.</p>
+<h1>Stock tracker</h1>
+<div class="stats"><div><b id="n">0</b><span>Items</span></div><div><b id="v">₦0</b><span>Stock value</span></div><div><b id="lo">0</b><span>Low stock (under 5)</span></div></div>
+<div class="card"><h2>Add an item</h2>
+<div class="form"><input id="name" placeholder="Item name"><input id="qty" type="number" min="0" placeholder="Quantity"><input id="price" type="number" min="0" placeholder="Price (₦)"><button class="btn" id="add">Add</button></div>
+<div class="msg" id="msg"></div></div>
+<div class="card"><h2>Your stock</h2><div id="list"></div></div>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},raw=null,items;
+try{raw=localStorage.getItem("sl")}catch(e){}
+items=raw?JSON.parse(raw):[{name:"Rice, 50kg bag",qty:12,price:78000},{name:"Vegetable oil, 5L",qty:3,price:12500},{name:"Sugar, carton",qty:8,price:24000}];
+function save(){try{localStorage.setItem("sl",JSON.stringify(items))}catch(e){}}
+function fmt(n){return "₦"+n.toLocaleString("en-NG")}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function btn(t,f,c){var b=el("button",c,t);b.onclick=f;return b}
+function draw(){var box=$("list"),v=0,lo=0;box.innerHTML="";
+if(!items.length)box.textContent="No items yet. Add your first one above.";
+items.forEach(function(it,i){v+=it.qty*it.price;var low=it.qty<5;if(low)lo++;
+var r=el("div","row"+(low?" low":"")),q=el("div","qty");
+q.append(btn("−",function(){if(it.qty>0){it.qty--;save();draw()}}),el("span","",String(it.qty)),btn("+",function(){it.qty++;save();draw()}));
+r.append(el("span","nm",it.name+(low?" · LOW STOCK":"")),q,el("span","",fmt(it.qty*it.price)),btn("Delete",function(){items.splice(i,1);save();draw()},"del"));
+box.appendChild(r)});
+$("n").textContent=items.length;$("v").textContent=fmt(v);$("lo").textContent=lo}
+$("add").onclick=function(){var n=$("name").value.trim(),q=parseInt($("qty").value,10),p=parseFloat($("price").value),m=$("msg");
+if(!n||isNaN(q)||q<0||isNaN(p)||p<0){m.className="msg bad";m.textContent="Enter an item name, a quantity and a price.";return}
+items.push({name:n,qty:q,price:p});save();$("name").value="";$("qty").value="";$("price").value="";m.className="msg ok";m.textContent="Item added.";draw()};
+draw();
+</script></body></html>
