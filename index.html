@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LORDSGARDEN | Software Development Company in Nigeria</title>
-  <meta name="description" content="LORDSGARDEN is a Nigerian software development company, We build web apps, mobile apps, SaaS products, cloud systems and more.">
+  <title>LORDSGARDEN | Software Development Company</title>
+  <meta name="description" content="LORDSGARDEN is a software development company founded in 2026. We build custom software, SaaS products, websites and mobile apps for businesses that want to grow.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div id="progress"></div>
 
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="LORDSGARDEN home">
-        <!-- Temporary logo mark. Replace with your real logo later. -->
         <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#5b2a9e"/><path d="M10 9v16h14" fill="none" stroke="#e5b73b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         LORDSGARDEN
       </a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="index.html" aria-current="page">Home</a>
+        <a href="index.html">Home</a>
         <a href="services.html">Services</a>
         <a href="work.html">Work</a>
         <a href="about.html">About</a>
@@ -31,14 +31,16 @@
   </header>
 
   <main>
-        <section class="hero" id="hero">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
       <div class="blob b1"></div>
       <div class="blob b2"></div>
       <div class="wrap hero-grid">
         <div>
-          <span class="badge">Founded in 2026 in Nigeria</span>
+          <span class="badge">Founded 2026</span>
           <h1>We build <span class="swap" id="swap">software</span> that moves your business forward.</h1>
-          <p>Big ideas, clean code, real launches. LORDSGARDEN is a Nigerian software company that designs, builds and runs the digital products your business needs to win.</p>
+          <p>LORDSGARDEN is a software development company. We take your idea, or the everyday problem that slows your business down, and turn it into a fast, reliable digital product. We stay with you from the first conversation to launch day, and long after.</p>
           <div class="row">
             <a class="btn btn-gold" href="contact.html">Start a project</a>
             <a class="btn btn-outline" href="services.html">Explore our services</a>
@@ -49,7 +51,7 @@
 <pre><span class="c-c">// Your idea, shipped.</span>
 <span class="c-k">const</span> project = {
   client: <span class="c-s">"You"</span>,
-  stack: [<span class="c-s">"Web"</span>, <span class="c-s">"Mobile"</span>, <span class="c-s">"Cloud"</span>],
+  stack: [<span class="c-s">"Web"</span>, <span class="c-s">"Mobile"</span>, <span class="c-s">"SaaS"</span>],
   support: <span class="c-s">"after launch"</span>
 };
 
@@ -60,43 +62,157 @@
       </div>
     </section>
 
-        <section class="section">
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Technologies we work with">
+      <div class="ticker-track" id="ticker-track">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Python</span><span>Flutter</span><span>PostgreSQL</span><span>MongoDB</span><span>AWS</span><span>Docker</span><span>Git</span><span>Figma</span>
+      </div>
+    </div>
+
+    <!-- OUR STORY -->
+    <section class="section">
+      <div class="wrap split">
+        <div class="photo">
+          <img src="images/founder.jpg" alt="Chisom Valentine Louis, founder of LORDSGARDEN" loading="lazy">
+        </div>
+        <div>
+          <h2>Our story</h2>
+          <p class="lead">LORDSGARDEN began with a simple belief: good software should improve everyday life, not complicate it.</p>
+          <p style="margin-top:1rem">Our founder, Chisom Valentine Louis, started the company in 2026 because of a deep passion for technology and a clear goal. He wanted to improve daily life for people in Nigeria, across Africa and, in time, all of mankind. Software is one of the most powerful tools we have for doing that.</p>
+          <p style="margin-top:1rem">Too many businesses still run on notebooks, scattered spreadsheets and tools that were never designed for them. Too many good ideas never leave the notebook because building them seems expensive or confusing. We exist to change that, one project at a time.</p>
+          <p style="margin-top:1rem">We are a young company, and we say so openly. That is an advantage as much as a limit. You work directly with the people who build your product, you get straight answers, and your project receives our full attention.</p>
+          <a class="btn btn-purple" href="about.html" style="margin-top:1.6rem">Meet LORDSGARDEN</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION -->
+    <section class="section section-soft">
+      <div class="wrap">
+        <h2>What we stand for</h2>
+        <p class="lead">Three ideas guide every decision we make, from the code we write to the way we talk to our clients.</p>
+        <div class="grid">
+          <article class="card"><h3>Our mission</h3><p>To build useful, dependable software that makes life easier for businesses and the people they serve. We measure our work by the time it saves and the problems it solves, not by how complicated it looks.</p></article>
+          <article class="card"><h3>Our approach</h3><p>We start by listening. Before we write any code, we make sure we understand your goals, your customers and the way your team really works. The best technology is the kind that fits naturally into your day.</p></article>
+          <article class="card"><h3>Our promise</h3><p>We will be honest about what is possible, clear about what it costs and open about our progress. If something is not working, you will hear it from us first, together with a plan to fix it.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMS WE SOLVE -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Problems we help you solve</h2>
+        <p class="lead">Most businesses do not need more technology. They need the right technology, built around the way they work. These are some of the situations we help with most.</p>
+        <div class="grid">
+          <article class="card"><h3>Still using notebooks and spreadsheets?</h3><p>Paper records get lost, and spreadsheets break when more than one person uses them. We build simple systems for stock, sales and customer records, so your information is accurate, safe and easy to find.</p></article>
+          <article class="card"><h3>Hard to find online?</h3><p>If customers cannot find you or trust what they see, they go elsewhere. We design fast, professional websites that load well on any phone and make it easy for people to contact you or buy from you.</p></article>
+          <article class="card"><h3>Have an idea but no technical team?</h3><p>You do not need to understand code to build a product. We help you decide what to build first, then build it, test it with real users and improve it, so you do not waste money on features nobody needs.</p></article>
+          <article class="card"><h3>Need payments or bookings online?</h3><p>Customers expect to pay and book in a few taps. We build checkout, booking and subscription flows that are simple to use and connect to the payment methods your customers already trust.</p></article>
+          <article class="card"><h3>Spending hours on repeated tasks?</h3><p>If your team copies the same information between tools every day, that time can be saved. We connect your existing tools and automate the repetitive work, so your people can focus on customers.</p></article>
+          <article class="card"><h3>Outgrown your current software?</h3><p>A tool that worked for ten customers may struggle with a thousand. We rebuild and improve existing systems so they stay fast and reliable as your business grows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-soft">
       <div class="wrap">
         <h2>What we build</h2>
-        <p class="lead">From the first sketch to launch and beyond, our engineers handle every layer of your product.</p>
+        <p class="lead">From the first sketch to launch and beyond, our engineers handle every layer of your product. You can choose one service or combine several.</p>
         <div class="grid">
-          <article class="card"><h3>Software development</h3><p>Custom software built around how your business works, from operations and finance to schools and clinics.</p></article>
-          <article class="card"><h3>SaaS development</h3><p>Subscription software with accounts, billing, admin tools and room to grow as your users do.</p></article>
-          <article class="card"><h3>Web development</h3><p>Fast websites, web apps and dashboards that work on every device.</p></article>
-          <article class="card"><h3>App development</h3><p>Android and iOS apps built for real users, including those on slow networks.</p></article>
-          <article class="card"><h3>Full-stack development</h3><p>Front end, back end, database and hosting handled by one team, so nothing gets lost between parts.</p></article>
+          <article class="card"><h3>Software development</h3><p>Custom software built around the way your business works, from operations and finance to schools and clinics. You get a system that fits your team, instead of forcing your team to fit a tool. We build it cleanly, so it can grow and so other developers can understand it later.</p></article>
+          <article class="card"><h3>SaaS development</h3><p>Subscription products with user accounts, secure login, billing and an admin area. We help you decide what belongs in the first version, launch it quickly, and then improve it using real feedback from your first customers.</p></article>
+          <article class="card"><h3>Web development</h3><p>Company websites, web apps and dashboards that look sharp, load fast and work on every phone, tablet and computer. We pay attention to speed, clarity and trust, because those are what turn visitors into customers.</p></article>
+          <article class="card"><h3>App development</h3><p>Android and iOS apps designed for real conditions, including small screens and slower networks, so everyone can use your product comfortably. We test on real devices and help you publish to the app stores.</p></article>
+          <article class="card"><h3>Full-stack development</h3><p>The screens people see, the logic behind them, the database and the hosting, all handled by one team. Nothing gets lost between parts, and you have a single place to go for answers.</p></article>
         </div>
         <a class="more" href="services.html">See all services in detail</a>
       </div>
     </section>
 
+    <!-- INDUSTRIES -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Who we build for</h2>
+        <p class="lead">Good software looks different in every industry. We take the time to learn how your field works before we design anything.</p>
+        <div class="grid">
+          <article class="card"><h3>Retail and commerce</h3><p>Online stores, stock control, sales reports and customer records for shops and growing brands.</p></article>
+          <article class="card"><h3>Education</h3><p>Tools for attendance, results, fee tracking and communication between schools, teachers and parents.</p></article>
+          <article class="card"><h3>Health and wellness</h3><p>Appointment booking, patient records and reminders for clinics, pharmacies and wellness providers.</p></article>
+          <article class="card"><h3>Logistics and delivery</h3><p>Order tracking, route planning and driver apps that keep deliveries organised and customers informed.</p></article>
+          <article class="card"><h3>Finance and services</h3><p>Secure platforms for invoicing, payments, client management and reporting.</p></article>
+          <article class="card"><h3>Startups</h3><p>Focused first versions of new products, built quickly so you can test your idea with real users.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
     <section class="section section-soft">
       <div class="wrap">
+        <h2>Why work with LORDSGARDEN</h2>
+        <p class="lead">We are new, so we earn your trust through the way we work, and we put our commitments in writing.</p>
+        <div class="trust">
+          <div><strong>Weekly demos</strong><span>You see working software every week, so problems show up early and nothing surprises you at the end.</span></div>
+          <div><strong>Clear, written scope</strong><span>Price, features and dates are agreed before we start, so you always know what you are paying for.</span></div>
+          <div><strong>You own your code</strong><span>Once you have paid, the source code belongs to you. You are never locked in.</span></div>
+          <div><strong>Support after launch</strong><span>Launch day is the beginning. We stay to fix problems and add improvements as your business grows.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="wrap">
         <h2>How we work with you</h2>
-        <p class="lead">A clear process with a demo every week, so you always see real progress.</p>
+        <p class="lead">A clear process with regular updates, so you always know where your project stands and what happens next.</p>
         <ol class="steps">
-          <li><h3>Discover</h3><p>We learn your goals, users and budget, then agree a clear plan.</p></li>
-          <li><h3>Design and build</h3><p>We design the screens, then build in short cycles with regular demos.</p></li>
-          <li><h3>Launch</h3><p>We test, release and watch closely for problems on day one.</p></li>
-          <li><h3>Grow</h3><p>We keep improving, fixing and adding features as your business grows.</p></li>
+          <li><h3>Discover</h3><p>We listen first. We learn about your business, your users and your budget, then agree a clear plan and a realistic first release. You receive this in writing before any work begins.</p></li>
+          <li><h3>Design and build</h3><p>We design the screens so you can see and approve them before we write code. Then we build in short cycles, with a demo at the end of each one, so you can guide the product as it takes shape.</p></li>
+          <li><h3>Launch</h3><p>We test everything carefully, release your product and watch closely for problems during the first days. If something needs attention, we fix it quickly.</p></li>
+          <li><h3>Grow</h3><p>We keep supporting you with fixes, updates and new features as your customers and your ideas grow. Many of the best improvements come from what real users tell us after launch.</p></li>
         </ol>
       </div>
     </section>
 
+    <!-- WORKING WITH US -->
+    <section class="section section-soft">
+      <div class="wrap">
+        <h2>What it is like to work with us</h2>
+        <p class="lead">Software projects often feel stressful because clients are left in the dark. We aim to make yours feel calm and clear.</p>
+        <p style="margin-top:1.4rem">You will always have one person who knows your project well and answers your questions quickly. We explain technical decisions in plain language, and we tell you the reasons behind our recommendations, so you stay in control of your product.</p>
+        <p style="margin-top:1rem">We also tell you when something is not worth building. If a simpler solution will serve you better, or if a feature can wait until later, we say so, even when it means a smaller project. We would rather earn your trust and your next project than sell you something you do not need.</p>
+        <p style="margin-top:1rem">Finally, we care about quality in the details: fast loading pages, clear wording, secure handling of your customers’ information and code that is tidy enough for any developer to continue after us.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Questions you may have</h2>
+        <p class="lead">If your question is not answered here, send us a message and we will reply within two working days.</p>
+        <div class="grid">
+          <article class="card"><h3>How much does a project cost?</h3><p>It depends on what you need. After we talk about your idea, we send a written quote with a clear scope, so there are no hidden costs. If your budget is limited, we will suggest a smaller first version that you can grow later.</p></article>
+          <article class="card"><h3>How long does it take?</h3><p>A simple website can take a few weeks. A larger product takes longer. We give you a realistic timeline before we start and keep it updated as the work moves forward.</p></article>
+          <article class="card"><h3>I only have an idea. Can you help?</h3><p>Yes. Many good products begin as a rough idea. We help you shape it, choose what to build first and turn it into a working product that you can test with real users.</p></article>
+          <article class="card"><h3>Who owns the finished product?</h3><p>You do. Once the agreed payments are complete, the source code and the content of your product belong to you.</p></article>
+          <article class="card"><h3>Will you help after the launch?</h3><p>Yes. We offer support and maintenance plans, including bug fixes, security updates and small improvements, so your product stays healthy.</p></article>
+          <article class="card"><h3>Can you work with clients in other countries?</h3><p>Yes. We work with clients remotely and stay in touch through calls, messages and regular demos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
     <section class="cta">
       <div class="wrap">
         <div>
-          <h2>Have an idea or a problem to solve?</h2>
-          <p>Tell us about it. We will reply with honest advice and a clear next step.</p>
+          <h2>Got an idea? Let’s grow it.</h2>
+          <p>Tell us what you want to build. We will reply within two working days with honest advice and a clear next step.</p>
         </div>
         <a class="btn btn-gold" href="contact.html">Talk to LORDSGARDEN</a>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
@@ -104,7 +220,7 @@
       <div class="foot-grid">
         <div>
           <h3>LORDSGARDEN</h3>
-          <p>A software development company in Nigeria. We build software that helps businesses grow.</p>
+          <p>A software development company founded in 2026. We build software that helps businesses grow.</p>
         </div>
         <div>
           <h3>Pages</h3>
@@ -119,14 +235,13 @@
         <div>
           <h3>Contact</h3>
           <ul>
-            <!-- Replace these placeholders with your real details -->
-            <li>@lordsgard@gmail.com</li>
-            <li>+234 07034124832</li>
+            <li>hello@yourdomain.com</li>
+            <li>+234 000 000 0000</li>
             <li>Nigeria</li>
           </ul>
         </div>
       </div>
-      <p class="copy">© <span id="year">2027</span> LORDSGARDEN. All rights reserved.</p>
+      <p class="copy">© <span id="year">2026</span> LORDSGARDEN. All rights reserved.</p>
     </div>
   </footer>
 
