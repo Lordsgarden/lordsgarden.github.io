@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services | LORDSGARDEN</title>
-  <meta name="description" content="LORDSGARDEN builds custom software, SaaS products, websites, mobile apps and full-stack systems for businesses in Nigeria and beyond.">
+  <meta name="description" content="LORDSGARDEN builds custom software, SaaS products, websites, mobile apps and full-stack systems. See what each service includes and how projects are run.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,7 +22,7 @@
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
+        <a href="services.html" aria-current="page">Services</a>
         <a href="work.html">Work</a>
         <a href="about.html">About</a>
         <a class="btn btn-purple" href="contact.html">Contact us</a>
@@ -31,12 +31,14 @@
   </header>
 
   <main>
+
+    <!-- BANNER -->
     <section class="page-hero">
       <div class="blob b1"></div>
       <div class="wrap">
-        <span class="badge">Our services</span>
-        <h1>Five ways we turn ideas into working software.</h1>
-        <p>Pick one service or combine them. Every project gets a clear plan, weekly demos and support after launch.</p>
+        <span class="badge">Services</span>
+        <h1>Five ways to turn an idea into working software.</h1>
+        <p>Choose one service or combine several. Every project starts with a conversation, a written plan and a clear price, and it ends with a product you own.</p>
         <div class="chips">
           <a href="#software">Software</a>
           <a href="#saas">SaaS</a>
@@ -47,128 +49,249 @@
       </div>
     </section>
 
-    <section class="section" id="software">
+    <!-- HOW TO CHOOSE -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Not sure which service you need?</h2>
+        <p class="lead">Most people arrive with a problem or an idea, not a technical specification. That is exactly how it should be. This quick guide shows where most needs fit.</p>
+        <div class="grid">
+          <article class="card"><h3>“My business runs on paper and spreadsheets.”</h3><p>You probably need <a href="#software"><strong>software development</strong></a>: a custom system for your records, stock, sales or reporting.</p></article>
+          <article class="card"><h3>“I want to launch a subscription product.”</h3><p>You need <a href="#saas"><strong>SaaS development</strong></a>: accounts, billing and an admin area, built to grow.</p></article>
+          <article class="card"><h3>“I need a professional online presence.”</h3><p>You need <a href="#web"><strong>web development</strong></a>: a fast website or web app that builds trust and brings in customers.</p></article>
+          <article class="card"><h3>“My customers should use my service from their phones.”</h3><p>You need <a href="#app"><strong>app development</strong></a>: an Android and iOS app designed for real conditions.</p></article>
+          <article class="card"><h3>“I have a bigger idea with many moving parts.”</h3><p>You need <a href="#fullstack"><strong>full-stack development</strong></a>: every layer built together, in one place.</p></article>
+          <article class="card"><h3>“I honestly do not know.”</h3><p>That is fine. <a href="contact.html"><strong>Describe your situation</strong></a> and you will receive honest advice on what to build first, even if the answer is a smaller project than you expected.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE -->
+    <section class="section section-soft" id="software">
       <div class="wrap service">
         <div>
           <h2>Software development</h2>
-          <p class="lead">Custom software built around the way your business really works, instead of forcing your team into a tool that doesn’t fit.</p>
-          <p style="margin-top:1rem">We start by learning your process, then build a system that saves time, reduces mistakes and grows with you.</p>
+          <p class="lead">Custom software built around the way your business really works, instead of forcing your team to fit a tool that was never designed for you.</p>
+          <p style="margin-top:1rem">Off-the-shelf tools are fine until your process is different from everyone else’s. Then people start working around the software: copying data between systems, keeping side notes, double-checking numbers by hand. Custom software removes those workarounds. It does the specific thing your business needs, in the way your team already thinks.</p>
+          <p style="margin-top:1rem">Every project begins by learning how the work is done today, where time is lost and where mistakes happen. The system is then designed around those facts, and it is built cleanly, so it can grow with you and so another developer can understand it later.</p>
+          <p style="margin-top:1rem"><strong>Good for:</strong> shops, schools, clinics, logistics businesses, service companies and any team that has outgrown notebooks and spreadsheets.</p>
           <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Discuss your software</a>
         </div>
-        <div class="panel">
-          <h3>What you get</h3>
-          <ul class="ticks">
-            <li>Systems for operations, sales, stock, billing and reporting</li>
-            <li>Dashboards that show what is happening in your business</li>
-            <li>Tools that replace spreadsheets and paperwork</li>
-            <li>Clean code you own and can extend later</li>
-          </ul>
+        <div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ticks">
+              <li>A system designed around your real process</li>
+              <li>Stock, sales, billing, booking or records, depending on your need</li>
+              <li>Dashboards and reports that show what is happening</li>
+              <li>Different access for owners, staff and customers</li>
+              <li>Clear documentation, and code you own</li>
+            </ul>
+          </div>
+          <div class="panel" style="margin-top:1.2rem">
+            <h3>Examples</h3>
+            <ul class="ticks">
+              <li>A stock tracker for a shop with low-stock alerts</li>
+              <li>A fee and attendance system for a school</li>
+              <li>An order and delivery tracker for a logistics business</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-soft" id="saas">
+    <!-- SAAS -->
+    <section class="section" id="saas">
       <div class="wrap service">
         <div>
           <h2>SaaS development</h2>
-          <p class="lead">Have an idea for a subscription product? We take it from the first sketch to a live product people can sign up for and pay for.</p>
-          <p style="margin-top:1rem">We help you decide what to build first, so you can launch quickly, learn from real users and improve.</p>
+          <p class="lead">Have an idea for a product that customers pay for every month? This service takes it from the first sketch to a live product that people can sign up for and use.</p>
+          <p style="margin-top:1rem">SaaS, short for software as a service, is a product that many customers use online, usually for a subscription. The idea is simple. The execution has many parts: user accounts, secure login, plans and billing, an admin area, and a structure that keeps one customer’s information separate from another’s.</p>
+          <p style="margin-top:1rem">The most common mistake is trying to build everything at once. Instead, the plan is to decide what the first version must do, launch it quickly, and learn from real users before investing in more. This protects your money and gets you real feedback early.</p>
+          <p style="margin-top:1rem"><strong>Good for:</strong> founders with a product idea, businesses that want to sell their know-how as software, and teams turning an internal tool into a product.</p>
           <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Plan your SaaS product</a>
         </div>
-        <div class="panel">
-          <h3>What you get</h3>
-          <ul class="ticks">
-            <li>User accounts, sign-up and secure login</li>
-            <li>Subscription plans and online payments</li>
-            <li>An admin area to manage users and content</li>
-            <li>A first version (MVP) built to be tested and improved</li>
-          </ul>
+        <div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ticks">
+              <li>A focused first version (MVP) built to be tested</li>
+              <li>User accounts, sign-up and secure login</li>
+              <li>Subscription plans and online payments</li>
+              <li>An admin area to manage users and content</li>
+              <li>A roadmap for what to build next</li>
+            </ul>
+          </div>
+          <div class="panel" style="margin-top:1.2rem">
+            <h3>Examples</h3>
+            <ul class="ticks">
+              <li>School management software sold to schools monthly</li>
+              <li>A booking platform for salons and clinics</li>
+              <li>A bookkeeping tool for small businesses</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="web">
+    <!-- WEB -->
+    <section class="section section-soft" id="web">
       <div class="wrap service">
         <div>
           <h2>Web development</h2>
           <p class="lead">Fast, modern websites and web apps that look sharp, load quickly and work on every phone, tablet and computer.</p>
-          <p style="margin-top:1rem">From a company website to a full web platform, we design and build it so people can find you and trust you.</p>
+          <p style="margin-top:1rem">For most customers, your website is your first impression, and often the only one. People decide within seconds whether a business looks trustworthy. A slow, cluttered or broken site sends them elsewhere. A clear, fast and professional one earns the enquiry.</p>
+          <p style="margin-top:1rem">Speed and clarity come first. Pages are built to load quickly even on slower connections, text is written to be read on a small screen, and the next step for the visitor, whether calling, booking or buying, is always obvious. Pages are also structured so search engines can understand them.</p>
+          <p style="margin-top:1rem"><strong>Good for:</strong> new businesses, established companies with outdated sites, professionals who need credibility, and anyone who wants customers to find and contact them online.</p>
           <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Start your website</a>
         </div>
-        <div class="panel">
-          <h3>What you get</h3>
-          <ul class="ticks">
-            <li>Company websites, landing pages and web portals</li>
-            <li>Mobile-friendly design that loads quickly</li>
-            <li>Contact forms, bookings and online payments</li>
-            <li>Search-friendly pages that help customers find you</li>
-          </ul>
+        <div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ticks">
+              <li>Company websites, landing pages and web portals</li>
+              <li>A design that matches your brand and works on every screen</li>
+              <li>Contact forms, bookings and online payments where needed</li>
+              <li>Fast loading and search-friendly pages</li>
+              <li>Hosting set-up and a handover guide</li>
+            </ul>
+          </div>
+          <div class="panel" style="margin-top:1.2rem">
+            <h3>Examples</h3>
+            <ul class="ticks">
+              <li>A company website with a contact form</li>
+              <li>An online store with checkout</li>
+              <li>A customer portal where clients log in</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-soft" id="app">
+    <!-- APP -->
+    <section class="section" id="app">
       <div class="wrap service">
         <div>
           <h2>App development</h2>
           <p class="lead">Mobile apps for Android and iOS that feel smooth to use and put your business in your customers’ pockets.</p>
-          <p style="margin-top:1rem">We design with real conditions in mind, including slower networks and smaller phones, so your app works for everyone.</p>
+          <p style="margin-top:1rem">Most people here use the internet mostly on their phones. A good app is not a squeezed version of a website. It is designed from the start for a small screen, quick taps and short moments of attention.</p>
+          <p style="margin-top:1rem">Real conditions shape the design: slower networks, limited data, older phones and interruptions. Where it matters, apps can keep working with a weak connection and sync when it returns. Screens are tested on real devices before launch, not just on a computer.</p>
+          <p style="margin-top:1rem"><strong>Good to know:</strong> publishing to Google Play and the Apple App Store needs developer accounts, which carry their own fees and review times. These accounts belong to your business, so you stay in control of your app. Setting them up is part of the launch plan, and the first review can take a little time.</p>
+          <p style="margin-top:1rem"><strong>Good for:</strong> delivery and booking services, businesses with repeat customers, and any idea that depends on being in the user’s hand.</p>
           <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Build your app</a>
         </div>
-        <div class="panel">
-          <h3>What you get</h3>
-          <ul class="ticks">
-            <li>Apps for Android, iOS or both</li>
-            <li>Simple screens designed and tested before we build</li>
-            <li>Notifications, accounts and payments where you need them</li>
-            <li>Help publishing to the app stores</li>
-          </ul>
+        <div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ticks">
+              <li>Apps for Android, iOS or both</li>
+              <li>Simple screens designed and tested before building</li>
+              <li>Accounts, notifications and payments where needed</li>
+              <li>Design for slower networks and smaller phones</li>
+              <li>Help preparing and submitting to the app stores</li>
+            </ul>
+          </div>
+          <div class="panel" style="margin-top:1.2rem">
+            <h3>Examples</h3>
+            <ul class="ticks">
+              <li>A delivery app with live order tracking</li>
+              <li>A booking app for clinics or salons</li>
+              <li>A loyalty and ordering app for a restaurant</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="fullstack">
+    <!-- FULL-STACK -->
+    <section class="section section-soft" id="fullstack">
       <div class="wrap service">
         <div>
           <h2>Full-stack development</h2>
-          <p class="lead">One team for everything: the screens people see, the logic behind them, the database and the hosting.</p>
-          <p style="margin-top:1rem">With one team on every layer, nothing gets lost between parts, and you have one place to go for answers.</p>
-          <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Talk to our team</a>
+          <p class="lead">One place for everything: the screens people see, the logic behind them, the database that stores the information and the hosting that keeps it online.</p>
+          <p style="margin-top:1rem">A product has many layers. The front end is what users see and touch. The back end is the logic that makes it work. The database stores the information. The hosting keeps it all running. When different people or companies handle each layer, gaps appear between them, and those gaps are where bugs, delays and finger-pointing live.</p>
+          <p style="margin-top:1rem">With full-stack development, one person plans and builds every layer together. Decisions are consistent, nothing falls between parts, and you have a single place to go with questions. It also connects your product to the tools you already use, such as payments, messaging and accounting systems.</p>
+          <p style="margin-top:1rem"><strong>Good for:</strong> bigger ideas with many moving parts, products that need both a website and an app, and projects that must connect to other services.</p>
+          <a class="btn btn-purple" href="contact.html" style="margin-top:1.6rem">Talk about your project</a>
         </div>
-        <div class="panel">
-          <h3>What you get</h3>
-          <ul class="ticks">
-            <li>Front end, back end and database built together</li>
-            <li>APIs and connections to the tools you already use</li>
-            <li>Secure hosting, backups and monitoring</li>
-            <li>Ongoing fixes and improvements after launch</li>
-          </ul>
+        <div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ticks">
+              <li>Front end, back end and database built together</li>
+              <li>APIs and connections to the tools you already use</li>
+              <li>Secure hosting, backups and monitoring set-up</li>
+              <li>A project repository that you own, with clear notes</li>
+              <li>A plan for fixes and improvements after launch</li>
+            </ul>
+          </div>
+          <div class="panel" style="margin-top:1.2rem">
+            <h3>Examples</h3>
+            <ul class="ticks">
+              <li>An online marketplace for local traders</li>
+              <li>A platform with a web dashboard and a mobile app</li>
+              <li>A system that links sales with accounting software</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- WHAT EVERY PROJECT INCLUDES -->
+    <section class="section">
+      <div class="wrap">
+        <h2>What every project includes</h2>
+        <p class="lead">Whichever service you choose, these things come with it.</p>
+        <div class="trust">
+          <div><strong>A written plan</strong><span>Scope, features, timeline and price agreed before work starts, so there are no surprises.</span></div>
+          <div><strong>Regular demos</strong><span>You see working software throughout, so you can guide the product as it takes shape.</span></div>
+          <div><strong>Testing before launch</strong><span>Everything is checked on real devices, with attention to speed, spelling, errors and security.</span></div>
+          <div><strong>You own the result</strong><span>Once you have paid, the code and content belong to you, in a repository you control.</span></div>
+          <div><strong>Clear documentation</strong><span>Plain notes on how your product works, so you are never dependent on one person’s memory.</span></div>
+          <div><strong>Support after launch</strong><span>Support plans for fixes, security updates and improvements as you grow.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
     <section class="section section-soft">
       <div class="wrap">
         <h2>How every project runs</h2>
-        <p class="lead">The same clear process, whichever service you choose.</p>
+        <p class="lead">The same clear process applies to every service, so you always know where your project stands.</p>
         <ol class="steps">
-          <li><h3>Discover</h3><p>We learn your goals, users and budget, then agree a clear plan.</p></li>
-          <li><h3>Design and build</h3><p>We design the screens, then build in short cycles with regular demos.</p></li>
-          <li><h3>Launch</h3><p>We test, release and watch closely for problems on day one.</p></li>
-          <li><h3>Grow</h3><p>We keep improving, fixing and adding features as you grow.</p></li>
+          <li><h3>Discover</h3><p>A conversation about your business, your users and your budget, followed by a written plan for a realistic first release.</p></li>
+          <li><h3>Design and build</h3><p>Screens are designed and approved first. Then the product is built in short cycles, with a demo at the end of each.</p></li>
+          <li><h3>Launch</h3><p>Careful testing, a smooth release and close attention to the first days, when problems are easiest to catch.</p></li>
+          <li><h3>Grow</h3><p>Fixes, updates and new features as your customers and your ideas grow, based on what real users show.</p></li>
         </ol>
       </div>
     </section>
 
+    <!-- FAQ -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Questions about services</h2>
+        <div class="grid">
+          <article class="card"><h3>How much will it cost?</h3><p>It depends on what you need. After a conversation about your idea, you receive a written quote with a clear scope. If your budget is limited, a smaller first version can be built and grown later.</p></article>
+          <article class="card"><h3>How long will it take?</h3><p>A simple website can take a few weeks. A larger product takes longer. A realistic timeline is agreed before work starts and updated as the project moves forward.</p></article>
+          <article class="card"><h3>Can I combine services?</h3><p>Yes. Many projects do, for example a website and an app, or a SaaS product with a marketing site. Full-stack development exists for exactly this.</p></article>
+          <article class="card"><h3>What if I only have an idea?</h3><p>That is a good place to start. The idea is shaped with you, the first version is chosen carefully, and it becomes a working product you can test with real users.</p></article>
+          <article class="card"><h3>Do I need to understand the technology?</h3><p>No. Everything is explained in plain language, together with the reasons behind each recommendation, so you can make good decisions without technical knowledge.</p></article>
+          <article class="card"><h3>What happens after launch?</h3><p>Support and maintenance plans cover bug fixes, security updates and small improvements. You can also continue building new features whenever you are ready.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
     <section class="cta">
       <div class="wrap">
         <div>
-          <h2>Not sure which service you need?</h2>
-          <p>Describe your idea and we’ll tell you what to build first.</p>
+          <h2>Ready to talk about your project?</h2>
+          <p>Describe what you want to build. You will receive a reply within two working days, with honest advice and a clear next step.</p>
         </div>
         <a class="btn btn-gold" href="contact.html">Talk to LORDSGARDEN</a>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
@@ -176,7 +299,7 @@
       <div class="foot-grid">
         <div>
           <h3>LORDSGARDEN</h3>
-          <p>A software development company founded in 2026 in Nigeria. We build software that helps businesses grow.</p>
+          <p>A founder-led software studio founded in 2026. Software that helps businesses grow.</p>
         </div>
         <div>
           <h3>Pages</h3>
@@ -204,5 +327,3 @@
   <script src="js/script.js"></script>
 </body>
 </html>
-
-  
