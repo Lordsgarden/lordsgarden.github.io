@@ -126,3 +126,17 @@
     start();
   }
 })();
+// ----- WhatsApp chat button -----
+(function () {
+  var number = "2347019072963";
+  var text = "Hello LORDSGARDEN, I would like to talk about a project.";
+
+  var a = document.createElement("a");
+  a.className = "wa-btn";
+  a.href = "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.setAttribute("aria-label", "Chat with LORDSGARDEN on WhatsApp");
+  a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.8 3 11.5c0 1.9.7 3.7 1.9 5.1L4 21l4.6-1.3c1 .5 2.2.8 3.4.8 5 0 9-3.8 9-8.5S17 3 12 3z"/></svg><span>WhatsApp</span>';
+  document.body.appendChild(a);
+})();
