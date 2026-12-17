@@ -262,3 +262,5 @@ img { max-width: 100%; }
   .site-header { position: static; }
   .brand img { width: 40px; height: 40px; }
 }
+/* Header scrolls away with the page */
+.site-header { position: relative; top: auto; }
