@@ -254,3 +254,11 @@ img { max-width: 100%; }
   flex-shrink: 0;
   display: block;
 }
+/* Header: slim, fixed on computers, scrolls away on phones */
+.bar { min-height: 56px; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.site-header { box-shadow: 0 2px 14px rgba(37, 16, 74, 0.08); }
+@media (max-width: 820px) {
+  .site-header { position: static; }
+  .brand img { width: 40px; height: 40px; }
+}
