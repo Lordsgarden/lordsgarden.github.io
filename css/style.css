@@ -264,3 +264,8 @@ img { max-width: 100%; }
 }
 /* Header scrolls away with the page */
 .site-header { position: relative; top: auto; }
+/* Header scrolls away with the page */
+.site-header {
+  position: relative !important;
+  top: auto !important;
+}
